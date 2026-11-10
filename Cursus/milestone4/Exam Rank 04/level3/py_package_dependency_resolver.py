@@ -19,3 +19,9 @@ def package_dependency_resolver(packages: dict[str, list[str]]) -> list[str]:
 				cola.append(sig)
 
 	return resultado if len(resultado) == len(packages) else []
+
+def main() -> int:
+	print(package_dependency_resolver({"web": [], "api": [], "frontend": ["web"], "backend": ["api"]}))
+
+if __name__ == "__main__":
+	main()
