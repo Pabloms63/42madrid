@@ -23,6 +23,7 @@ Dentro de Cursus se encuentran estos contenidos:
 4. Milestone3 ✅
 5. MIlestone4 🔄
 6. Milestone5
+7. Milestone6
 
 ---
 
@@ -44,11 +45,11 @@ Dentro de Cursus se encuentran estos contenidos:
 
 ---
 
-# MIlestone2
+# Milestone2
 1. 🗃️ Push_swap (C): ✅
    Proyecto que nos permite reordenar datos de forma controlada mediante operaciones simples.
 
-2. 😈 Examen Rank 2 (C): ✅
+2. 😠 Examen Rank 2 (C): ✅
    Examen de 4 niveles propio del milestone2.
 
 3. 🐍 Módulos de Python: ✅
@@ -70,7 +71,7 @@ Dentro de Cursus se encuentran estos contenidos:
 
 ---
 
-# MIlestone3
+# Milestone3
 1. 😠 Exam Rank 03 (Python): ✅
     Examen propio del milestone 3.
 
@@ -78,16 +79,25 @@ Dentro de Cursus se encuentran estos contenidos:
     Simulación concurrente donde varios coders (programadores) compiten por un número limitado de dongles (USBs) utilizando hilos POSIX, mutexes y técnicas de sincronización de recursos.
 
 3. 🤖 Call Me Maybe (Python): ✅
-   Implementa Function Calling sobre un LLM pequeño sin confiar en que el modelo genere un JSON correcto. En vez de generar libre y validar después, se fuerza la validez token a token con decodificación restringida.
+   Implementa Function Calling sobre un LLM pequeño sin confiar en que el modelo genere un JSON correcto. En vez de generar libre y validar después, se fuerza la validez token a token con decodificación              restringida.
 
-5. 🚁 Fly-In (Python): ✅
+4. 🚁 Fly-In (Python): ✅
    Gestiona la ruta de una flota de drones desde el punto de inicio hasta el punto final a través de una red de zonas conectadas, en el mínimo número de turnos posibles.
    
 ---
 
-# MIlestone4
-1. Exam Rank 04 (Python): 🔄
+# Milestone4
+1. 😈 Exam Rank 04 (Python): ✅
    Examen propio del milestone 4.
+
+2. 🌐 NetPractice: 🔄
+   Consiste en configurar redes pequeñas simuladas: direcciones IP, máscaras de subred, routers, switches y la puerta de enlace por defecto (gateway).
+
+3. 🧠 RAG against the machine: 🔄
+   Desarrollo de un sistema RAG que responda preguntas sobre código mediante la búsqueda inteligente de información relevante y la generación de respuestas basadas en evidencias, utilizando TF-IDF y BM25.
+
+4. 🟡 Pac-Man: 🔄
+   Recreación del famoso juego arcade 'Pac-Man' con Python.
 
 
 🚧🚧🚧🚧🚧🚧🚧🚧🚧🚧🚧🚧🚧🚧 -- Futuras actualizaciones...
