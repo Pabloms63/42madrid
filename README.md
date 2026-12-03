@@ -90,7 +90,7 @@ Dentro de Cursus se encuentran estos contenidos:
 1. 😈 Exam Rank 04 (Python): ✅
    Examen propio del milestone 4.
 
-2. 🌐 NetPractice: 🔄
+2. 🌐 NetPractice: ✅
    Consiste en configurar redes pequeñas simuladas: direcciones IP, máscaras de subred, routers, switches y la puerta de enlace por defecto (gateway).
 
 3. 🧠 RAG against the machine: 🔄
