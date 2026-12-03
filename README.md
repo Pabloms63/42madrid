@@ -10,7 +10,7 @@
 - 🏊 Piscina: ✅
   Aquí están ubicados todos los proyectos básicos e introducción a C vistos en la piscina.
 - 🧪 Pruebas:
-  Como indica el nombre en esa carpeta voy subiendo pruebillas acerca de dudas que me van surgiendo.
+  Como indica el nombre en esa carpeta voy subiendo pruebecillas acerca de dudas que me van surgiendo.
 
 ---
 
