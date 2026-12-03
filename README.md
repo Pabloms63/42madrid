@@ -8,7 +8,7 @@
 - 🏫 Cursus: 🔄
   La más importante, dónde se encuentran todos los proyectos importantes del curso.
 - 🏊 Piscina: ✅
-  Aquí estas ubicados todos los proyectos básicos e introducción a C vistos en la piscina.
+  Aquí están ubicados todos los proyectos básicos e introducción a C vistos en la piscina.
 - 🧪 Pruebas:
   Como indica el nombre en esa carpeta voy subiendo pruebillas acerca de dudas que me van surgiendo.
 
